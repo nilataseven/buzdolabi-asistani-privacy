@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Gizlilik Politikası | Buzdolabı Asistanı</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+
+      body {
+        margin: 0 auto;
+        max-width: 52rem;
+        padding: 2rem 1.25rem 4rem;
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+
+      a {
+        color: LinkText;
+      }
+
+      .draft {
+        border: 1px solid currentColor;
+        border-radius: 0.75rem;
+        padding: 1rem;
+      }
+
+      section {
+        margin-block: 2rem;
+      }
+
+      li {
+        margin-block: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Gizlilik Politikası</h1>
+      <p><strong>Buzdolabı Asistanı</strong> · Son güncelleme: 26 Aralık 2026</p>
+
+      <aside class="draft" aria-label="Yayın öncesi tamamlanması gereken bilgiler">
+        <strong>Yayın taslağı:</strong>
+        Yayınlamadan önce uygulama sorumlusunun yasal adı ve gizlilik iletişim
+        adresi eklenmeli; Firebase, Google Play ve App Store ayarlarıyla bu
+        metindeki veri akışları karşılaştırılmalıdır.
+        <br>
+        <strong>Uygulama sorumlusu:</strong> [rabia nil ataseven]
+        <br>
+        <strong>Gizlilik iletişimi:</strong> [rabianilataseven@gmail.com]
+      </aside>
+
+      <section lang="tr">
+        <h2>Türkçe</h2>
+        <p>
+          Buzdolabı Asistanı, ürün ve alışveriş bilgilerini öncelikle cihazınızda
+          tutar. Hesap oluşturma, reklam profili veya uygulama içi analitik
+          kullanılmaz. Aşağıda, uygulamanın çalışması için cihaz dışına çıkan
+          sınırlı bilgiler açıklanmıştır.
+        </p>
+
+        <h3>Cihazda tutulan bilgiler</h3>
+        <p>
+          Ürün, stok, son kullanma tarihi, alışveriş, harcama, bütçe ve tercih
+          ayarları yerel veritabanında veya uygulama ayarlarında saklanır.
+          Bildirimler cihazda zamanlanır. Uygulama verilerini silmek yerel
+          kayıtları kaldırır; sizin dışa aktarıp başka bir yere kaydettiğiniz
+          dosyalar ayrıca silinmelidir.
+        </p>
+
+        <h3>Ürün barkodu arama</h3>
+        <p>
+          Barkod taraması kamerayı yalnızca barkodu okumak için kullanır;
+          taranmış kamera görüntüleri uygulama tarafından kaydedilmez.
+          Ürün bilgisi arandığında barkod, Open Food Facts hizmetine HTTPS
+          üzerinden gönderilir. Sonuç bulunamazsa barkodsuz ürün ekleyebilirsiniz.
+          <a href="https://world.openfoodfacts.org/terms-of-use">Open Food Facts kullanım koşulları</a>.
+        </p>
+
+        <h3>Yapay zekâ istekleri</h3>
+        <p>
+          Siz bir AI özelliğini kullandığınızda, ilgili isteğe gerekli olan
+          veriler Firebase AI Logic üzerinden Google Gemini'ye gönderilir:
+        </p>
+        <ul>
+          <li>
+            Yemek önerisi için en fazla 40 stok satırının ürün adı, miktarı ve
+            son kullanma tarihine kalan gün bilgisi;
+          </li>
+          <li>
+            Kayıtlı alerji, sevilmeyen içerik ve beslenme tercihleri;
+          </li>
+          <li>
+            Harcama yorumu için aylık toplamlar, kategori toplamları ve varsa
+            bütçe tutarı.
+          </li>
+        </ul>
+        <p>
+          İsim, e-posta veya hesap kimliği AI istemine eklenmez. Bununla
+          birlikte, bu istekler özel yaşam ve sağlıkla ilgili tercihler
+          içerebilir. AI yanıtları cihazda önbelleğe alınabilir. AI önerileri
+          hatalı olabilir; alerji veya sağlık açısından güvenli olduklarını
+          garanti etmez. İçerik etiketlerini mutlaka kontrol edin.
+        </p>
+        <p>
+          Firebase Remote Config, AI model seçimini uygulamaya iletir.
+          Önbellek girdileri 7 gün sonra süresi dolmuş sayılır ve sonraki AI
+          isteğinde temizlenir.
+        </p>
+        <p>
+          İsteklerin Google tarafından işlenmesi ve saklanması Google'ın
+          yürürlükteki koşul ve gizlilik uygulamalarına tabidir:
+          <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.
+          <a href="https://ai.google.dev/gemini-api/terms">Gemini API koşullarını</a>
+          da inceleyin. Firebase AI Logic için kullanılan Google AI API planını ve ilgili
+          veri işleme ayarlarını yayın öncesi doğrulayın.
+        </p>
+
+        <h3>Çökme raporları ve uygulama doğrulaması</h3>
+        <p>
+          Yayın sürümünde Firebase Crashlytics, çökme ve kritik hata raporlarını
+          toplar. Bu raporlar hata yığın izlerini ve uygulama/cihaz/işletim
+          sistemi tanılama bilgilerini içerebilir. Firebase App Check,
+          uygulamanın gerçek bir cihazda çalıştığını doğrulamak için ilgili
+          platformun bütünlük sinyallerini Firebase'e iletir.
+          <a href="https://firebase.google.com/support/privacy">Firebase Gizlilik ve Güvenlik</a>.
+        </p>
+
+        <h3>Dışa aktarma ve saklama</h3>
+        <p>
+          Yedek dışa aktarma işlemini siz başlatırsınız; dosya seçtiğiniz
+          konuma kaydedilir veya seçtiğiniz paylaşım uygulamasına verilir.
+          Uygulama bu dosyanın sonraki kopyalarını yönetmez. Cihaz dışındaki
+          verilerin saklama süresi ilgili hizmet sağlayıcısının ayar ve
+          koşullarına bağlıdır.
+        </p>
+
+        <h3>Haklar ve iletişim</h3>
+        <p>
+          Gizlilik, erişim, düzeltme veya silme talepleri için yukarıdaki
+          iletişim adresini kullanın. Bu iletişim bilgileri tamamlanmadan bu
+          taslak mağaza gizlilik politikası olarak yayımlanmamalıdır.
+        </p>
+      </section>
+
+      <section lang="en">
+        <h2>English</h2>
+        <p>
+          Fridge Assistant stores inventory and shopping information primarily
+          on your device. It does not require an account and does not use
+          advertising profiles or in-app analytics. The limited data sent off
+          the device for app features is described below.
+        </p>
+
+        <h3>Stored on your device</h3>
+        <p>
+          Product, stock, expiry, shopping, spending, budget, and preference
+          settings are stored in the local database or app settings.
+          Notifications are scheduled locally. Deleting app data removes local
+          records; exported files you saved elsewhere must be deleted separately.
+        </p>
+
+        <h3>Barcode lookup</h3>
+        <p>
+          The camera is used to read product barcodes; the app does not save
+          scanned camera images. When product information is requested, the
+          barcode is sent over HTTPS to Open Food Facts. You can add a product
+          manually if no result is found.
+          <a href="https://world.openfoodfacts.org/terms-of-use">Open Food Facts terms</a>.
+        </p>
+
+        <h3>AI requests</h3>
+        <p>
+          When you use an AI feature, the data needed for that request is sent
+          to Google Gemini through Firebase AI Logic:
+        </p>
+        <ul>
+          <li>
+            For recipe suggestions: up to 40 stock rows containing product
+            names, quantities, and days until expiry;
+          </li>
+          <li>
+            Saved allergy, disliked-ingredient, and diet preferences;
+          </li>
+          <li>
+            For spending comments: monthly totals, category totals, and any
+            configured budget amount.
+          </li>
+        </ul>
+        <p>
+          Names, email addresses, and account identifiers are not added to AI
+          prompts. However, requests may contain information about personal
+          habits or health-related preferences. AI responses may be cached on
+          the device. AI suggestions can be wrong and are not a guarantee of
+          allergy or health safety; always check product labels.
+        </p>
+        <p>
+          Firebase Remote Config provides the AI model selection to the app.
+          Cache entries expire after 7 days and are removed on a later AI
+          request.
+        </p>
+        <p>
+          Google's processing and retention are subject to its applicable terms
+          and privacy practices:
+          <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+          Also review the
+          <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.
+          Verify the Google AI API plan and data processing settings used by
+          Firebase AI Logic before release.
+        </p>
+
+        <h3>Crash reports and app verification</h3>
+        <p>
+          In release builds, Firebase Crashlytics collects crash and critical
+          error reports. Reports may include stack traces and app, device, and
+          operating-system diagnostics. Firebase App Check sends platform
+          integrity signals to Firebase to help verify that the app is running
+          on a genuine device.
+          <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.
+        </p>
+
+        <h3>Exports and retention</h3>
+        <p>
+          You initiate backup exports; files are saved to a location you select
+          or passed to a sharing app you choose. The app does not manage
+          subsequent copies. Retention of data outside your device depends on
+          the applicable service provider's settings and terms.
+        </p>
+
+        <h3>Requests and contact</h3>
+        <p>
+          Use the contact address above for privacy, access, correction, or
+          deletion requests.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
